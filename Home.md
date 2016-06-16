@@ -6,4 +6,7 @@
 * bugfix - files page now loads its controller only once
 
 ## Live changes
-* 
+
+### 01/01/1970
+* feature - example
+* bugfix - example
