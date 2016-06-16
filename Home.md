@@ -4,7 +4,7 @@
 * feature - modeler has a new url: modeler.html -> /modeler/{id} which can be bookmarked etc
 * feature - unauthenticated users are now prompted to log in when opening files page and the files list is reloaded when the authentication is successful
 * bugfix - file name should now correctly be displayed in Firefox
-* bugfix - files page now loads its controller only once
+* bugfix - pages now load its controller only once
 * misc - analyze button now has a more consistent colour compared to overall colours
 
 ## Live changes
