@@ -1,6 +1,7 @@
 # Release notes
 
 ## Current changes
+* feature - modeler now prompts to log in if the user is not authenticated
 * feature - modeler has a new url: modeler.html -> /modeler/{id} which can be bookmarked etc
 * feature - modeler page title now shows model name
 * feature - unauthenticated users are now prompted to log in when opening files page and the files list is reloaded when the authentication is successful
