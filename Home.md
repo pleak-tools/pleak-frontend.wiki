@@ -2,6 +2,7 @@
 
 ## Current changes
 * feature - modeler has a new url: modeler.html -> /modeler/{id} which can be bookmarked etc
+* feature - modeler page title now shows model name
 * feature - unauthenticated users are now prompted to log in when opening files page and the files list is reloaded when the authentication is successful
 * bugfix - file name should now correctly be displayed in Firefox
 * bugfix - pages now load its controller only once
