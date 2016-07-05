@@ -1,6 +1,13 @@
 # Release notes
 
 ## Current changes
+* feature - file renaming
+* bugfix - relogging in modeler page does not overwrite changes anymore
+
+## Live changes
+
+### June 2016
+* feature - file sharing (authenticated users) and publishing (public)
 * feature - modeler page now prompts to log in if the user is not authenticated
 * feature - modeler page has a new url: modeler.html -> /modeler/{id} which can be bookmarked etc
 * feature - modeler page title now shows model name
@@ -8,9 +15,3 @@
 * bugfix - file name should now correctly be displayed in Firefox
 * bugfix - pages now load its controller only once
 * misc - analyze button now has a more consistent colour compared to overall colours
-
-## Live changes
-
-### 01/01/1970
-* feature - example
-* bugfix - example
