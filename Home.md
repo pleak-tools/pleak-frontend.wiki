@@ -4,6 +4,8 @@
 * feature - file renaming
 * feature - file names are now links that open a new tab
 * bugfix - relogging in modeler page does not overwrite changes anymore
+* bugfix - publishing a file doesn't close the window with the public link anymore
+* bugfix - publishing window now has an actual text input box for copying purposes
 
 ## Live changes
 
