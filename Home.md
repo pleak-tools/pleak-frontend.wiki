@@ -5,6 +5,10 @@
 * feature - sorting
 * feature - file renaming
 * feature - file names are now links that open a new tab
+* feature - file copying
+* feature - can now CTRL + S and ⌘ + S to save on modeler page
+* feature - can now user symbols " ", "(" and ")" in file names
+* feature - files and directories list now displays published items
 * bugfix - relogging in modeler page does not overwrite changes anymore
 * bugfix - publishing a file doesn't close the window with the public link anymore
 * bugfix - publishing window now has an actual text input box for copying purposes
