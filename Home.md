@@ -2,6 +2,7 @@
 
 ## Current changes
 * feature - directories
+* feature - sorting
 * feature - file renaming
 * feature - file names are now links that open a new tab
 * bugfix - relogging in modeler page does not overwrite changes anymore
